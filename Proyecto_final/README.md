@@ -70,7 +70,7 @@ flowchart TD
 
 El ESP32 se utiliza exclusivamente como intermediario. No procesa las variables ni ejecuta el modelo de inteligencia artificial.
 
-![Montaje del sistema durante la demostración](./docs/img/demostracion_pantalla_fpga.jpg)
+![Montaje del sistema durante la demostración](./docs/Img/demostracion_pantalla_fpga.jpg)
 
 *Montaje utilizado durante las pruebas en laboratorio, con la computadora enviando las mediciones y la DE10-Lite mostrando los resultados.*
 
@@ -250,7 +250,7 @@ Para este experimento mantuvimos constantes:
 
 Únicamente modificamos el valor de TDS, desde 50 hasta 250 ppm.
 
-![Gráfica del barrido de TDS](./docs/img/barrido_tds.png)
+![Gráfica del barrido de TDS](./docs/Img/barrido_tds.png)
 
 Esta prueba permitió observar que la puntuación cambiaba conforme aumentaba la concentración simulada de TDS.
 
@@ -264,11 +264,11 @@ Esto fue importante porque comprobamos que el sistema no se limitaba a reproduci
 
 | DE10-Lite durante la prueba | Datos enviados desde Python |
 |---|---|
-| ![DE10-Lite en funcionamiento](./docs/img/de10_lite_en_prueba.jpg) | ![Barrido desde la terminal](./docs/img/barrido_en_terminal.jpg) |
+| ![DE10-Lite en funcionamiento](./docs/Img/de10_lite_en_prueba.jpg) | ![Barrido desde la terminal](./docs/Img/barrido_en_terminal.jpg) |
 
 La terminal muestra los valores enviados y las puntuaciones calculadas por el modelo de referencia. Por su parte, la FPGA recibe los datos y produce su clasificación mediante los LEDs.
 
-![Detalle de la DE10-Lite](./docs/img/detalle_de10_lite.jpg)
+![Detalle de la DE10-Lite](./docs/Img/detalle_de10_lite.jpg)
 
 *Detalle de la tarjeta utilizada durante las pruebas de laboratorio.*
 
@@ -368,7 +368,7 @@ Proyecto_final/
 |   |-- tb/
 |
 |-- docs/
-|   |-- img/
+|   |-- Img/
 |
 |-- README.md
 ```
